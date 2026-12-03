@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this calculator or OPTO-FRUIT-12 checklist, please cite the accompanying review."
+title: "Light After Harvest: Postharvest Fruit Optogenetics Roadmap & OPTO-FRUIT-12 Calculator"
+authors:
+  - family-names: "[Your Last Name]"
+    given-names: "[Your First Name]"
+    orcid: "https://orcid.org/[0000-0000-0000-0000]"
+license: "MIT"
+url: "https://github.com/<your-username>/postharvest-fruit-optogenetics-roadmap"
